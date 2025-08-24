@@ -1,0 +1,24 @@
+# OS
+.DS_Store
+
+# Rust
+/rs/target
+**/target
+
+# Node/Bun
+/node_modules
+**/node_modules
+/bun.lockb
+**/bun.lockb
+/dist
+**/dist
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Editor
+.idea/
+.vscode/

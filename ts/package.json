@@ -1,0 +1,13 @@
+{
+  "name": "algods-ts",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "echo 'ts packages use bun directly'",
+    "test": "bun test",
+    "bench": "bun run packages/bench/src/index.ts",
+    "cli": "bun run packages/cli/src/index.ts"
+  }
+}

@@ -1,0 +1,14 @@
+[workspace]
+members = [
+  "crates/ds",
+  "crates/algo",
+  "crates/patterns",
+  "crates/cli",
+  "crates/bench",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+authors = ["Andrey Zelenin <you@example.com>"]
+license = "MIT"

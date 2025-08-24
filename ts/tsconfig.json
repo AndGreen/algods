@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/ds" },
+    { "path": "packages/algo" },
+    { "path": "packages/patterns" },
+    { "path": "packages/cli" },
+    { "path": "packages/bench" }
+  ]
+}

@@ -1,0 +1,10 @@
+[package]
+name = "algo"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+ds = { path = "../ds" }
+
+[dev-dependencies]

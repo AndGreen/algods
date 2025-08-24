@@ -1,0 +1,12 @@
+[package]
+name = "bench"
+version = "0.1.0"
+edition = "2021"
+
+[dev-dependencies]
+criterion = "0.5"
+algo = { path = "../algo" }
+
+[[bench]]
+name = "arrays_bench"
+harness = false
